@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BePro 분석</title><link rel="stylesheet" href="../style.css"></head><body><div class="wrap"><nav><strong>⚽ 축구 분석</strong><h2>FotMob 리그</h2><a href="../index.html" class="">요약 · 한국 선수</a><a href="../k-league-1.html" class="">K League 1</a><a href="../k-league-2.html" class="">K League 2</a><a href="../afc-champions-league-elite.html" class="">AFC Champions League Elite</a><a href="../afc-champions-league-two.html" class="">AFC Champions League Two</a><a href="../premier-league.html" class="">Premier League</a><a href="../championship.html" class="">Championship</a><a href="../bundesliga.html" class="">Bundesliga</a><a href="../2-bundesliga.html" class="">2. Bundesliga</a><h2>별도</h2><a href="../bepro/index.html" class="on">BePro 분석</a></nav><main><h1>BePro 분석 (비프로 확인)</h1>
+<p><em>상태: 자료 대기 중 — 아직 BePro 데이터를 받지 못해 약점 분석을 하지 못했습니다.</em></p>
+<h2>확인 시도</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>시트 <code>analytics.bepro.ai/analyze/238297/sheets/290583</code></td>
+<td>로그인 페이지(<code>pages.bepro.ai/auth/v2/sign-in</code>)로 리다이렉트됨. 인증 API <code>auth.bepro.ai</code> 401</td>
+</tr>
+<tr>
+<td>첨부 메모 스크린샷</td>
+<td>말풍선 아이콘 2개만 보이고 메모 본문은 없음</td>
+</tr>
+</tbody>
+</table>
+<h2>분석에 필요한 자료 (이 <code>bepro/</code> 폴더에 넣으면 됨)</h2>
+<ol>
+<li>시트 290583 내보내기: CSV/XLSX(이벤트·지표 표) 또는 PDF 리포트</li>
+<li>메모 본문: 말풍선을 펼친 화면 캡처(<code>memo_*.png</code>) 또는 텍스트(<code>memo.txt</code>)</li>
+<li>경기 정보: 분석 대상 팀(우리 팀/상대), 경기 일자, 상대 팀</li>
+</ol>
+<h2>자료를 받으면 정리할 항목</h2>
+<ul>
+<li><strong>수비 취약점</strong>: 실점·슈팅 허용 구역, 전환 수비 지연, 세트피스 수비</li>
+<li><strong>빌드업 취약점</strong>: 압박 시 볼 손실 위치, 전진 패스 실패 구간</li>
+<li><strong>공격 효율</strong>: 박스 진입 대비 슈팅·xG, 크로스 효율</li>
+<li><strong>선수별</strong>: 경합·드리블 실패, 실책 빈도, 활동량</li>
+<li><strong>메모 연계</strong>: 메모에 적힌 관찰 내용을 데이터로 검증</li>
+<li><strong>개선 제안</strong>: 훈련 포인트와 전술 조정안</li>
+</ul></main></div></body></html>
