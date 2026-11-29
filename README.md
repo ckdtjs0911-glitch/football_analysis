@@ -11,8 +11,7 @@ FotMob 계정에서 팔로우 중인 리그(K리그1·2, AFC 챔피언스리그 
 
 ```bash
 pip install -r requirements.txt
-python -m football.report   # 데이터 수집 + reports/*.md
-python -m football.site     # site/*.html 생성
+python -m football.report   # 데이터 수집 → site/*.html 까지 생성
 ```
 
 `site/index.html`을 브라우저로 열면 됩니다.

@@ -199,6 +199,10 @@ def main():
     md.append("\n## BePro\n\nBePro 작업물·메모는 `bepro/` 폴더 참고. 'BePro 확인' 요청 시 `bepro/BEPRO_REPORT.md` 로 정리.\n")
     (OUT / "README.md").write_text("\n".join(md), encoding="utf-8")
 
+    # 결과물은 항상 HTML 사이트로 생성
+    from . import site
+    site.build()
+
 
 if __name__ == "__main__":
     main()
